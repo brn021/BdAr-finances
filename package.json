@@ -1,0 +1,7 @@
+{
+  "name": "bdar-finances",
+  "private": true,
+  "scripts": {
+    "test": "node tests/core.test.cjs && node tests/backend.test.cjs"
+  }
+}
